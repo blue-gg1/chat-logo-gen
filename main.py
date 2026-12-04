@@ -121,7 +121,7 @@ def Main():
 
 def ByHand(AnyText):
     TextForImage = StringCleaner(AnyText)
-    TextToIcon(AnyText, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
+    TextToIcon(TextForImage, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
 
 
 ByHand('דיון סטודנטים חוגי - פדגוגיה עם AI')
