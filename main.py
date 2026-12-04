@@ -123,5 +123,5 @@ def ByHand(AnyText):
     TextForImage = StringCleaner(AnyText)
     TextToIcon(TextForImage, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
 
-
-ByHand('דיון סטודנטים חוגי - פדגוגיה עם AI')
+NewText= "דיון סטודנטים חוגי - פדגוגיה עם AI"
+ByHand(NewText)
