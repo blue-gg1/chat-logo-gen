@@ -120,8 +120,8 @@ def Main():
 
 
 def ByHand(AnyText):
-    TextForImage = StringCleaner(AnyText)
-    TextToIcon(TextForImage, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
+    # TextForImage = StringCleaner(AnyText)
+    TextToIcon(AnyText, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
 
 NewText= "דיון סטודנטים חוגי - פדגוגיה עם AI"
 ByHand(NewText)
