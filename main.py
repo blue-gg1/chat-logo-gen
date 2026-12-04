@@ -116,6 +116,12 @@ def Main():
         TextForImage = StringCleaner(CourseName)
 
         AddTextToImageAndDealWithString(TextForImage, "images/"+Course+".png", "2026-2027", Course) # the year here is any text to be added to the bottom of the logo.
+# Main()
 
 
-Main()
+def ByHand(AnyText):
+    TextForImage = StringCleaner(AnyText)
+    TextToIcon(AnyText, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
+
+
+ByHand('Test')
