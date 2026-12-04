@@ -124,4 +124,4 @@ def ByHand(AnyText):
     TextToIcon(AnyText, "NULL", "fonts/DavidLibre-Bold.ttf", AnyText+".png", "Null")
 
 
-ByHand('Test')
+ByHand('דיון סטודנטים חוגי - פדגוגיה עם AI')
