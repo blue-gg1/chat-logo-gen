@@ -106,12 +106,16 @@ def GetCourseFromFile():
 
 
 
-CourseList = GetCourseFromFile()
 
-for Course in CourseList:
-    print(Course)
-    CourseName = GetNamesFromShnaton(Course, 2027) # year is used for the api
-    # TextForImage = get_display(CourseName)
-    TextForImage = StringCleaner(CourseName)
+def Main():
+    CourseList = GetCourseFromFile()
+    for Course in CourseList:
+        print(Course)
+        CourseName = GetNamesFromShnaton(Course, 2027) # year is used for the api
+        # TextForImage = get_display(CourseName)
+        TextForImage = StringCleaner(CourseName)
 
-    AddTextToImageAndDealWithString(TextForImage, "images/"+Course+".png", "2026-2027", Course) # the year here is any text to be added to the bottom of the logo.
+        AddTextToImageAndDealWithString(TextForImage, "images/"+Course+".png", "2026-2027", Course) # the year here is any text to be added to the bottom of the logo.
+
+
+Main()
