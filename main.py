@@ -114,4 +114,4 @@ for Course in CourseList:
     # TextForImage = get_display(CourseName)
     TextForImage = StringCleaner(CourseName)
 
-    AddTextToImageAndDealWithString(TextForImage, Course+".png", "2026-2027", Course) # the year here is any text to be added to the bottom of the logo.
+    AddTextToImageAndDealWithString(TextForImage, "images/"+Course+".png", "2026-2027", Course) # the year here is any text to be added to the bottom of the logo.
